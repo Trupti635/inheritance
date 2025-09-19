@@ -1,0 +1,30 @@
+package com.herichical;
+
+
+   class Animal{
+	   void eat() {
+		   System.out.println("The animal is eating food");
+	   }
+   }
+   class Dog extends Animal{
+	   void run() {
+		   System.out.println("The dog is runnig");
+	   }
+   }
+   class Puppy extends Dog{
+	   void play() {
+		   System.out.println("The puppy is playing ball");
+	   }
+   }
+public class PuppyMain {
+
+	public static void main(String[] args) {
+		   Puppy p1=  new Puppy();
+		  p1.eat();
+		  p1.run();
+		  p1.play();
+		Dog d1=new Dog();
+		     d1.eat();
+		     d1.run();
+
+	}
